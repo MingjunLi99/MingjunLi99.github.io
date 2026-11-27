@@ -40,7 +40,8 @@ I obtained my B.Eng. degree in the School of Automation Science and Engineering 
 
 == Publication
 === Conference papers
-- \[C5\] *Mingjun Li*, Siying Yu, Lancheng Zou, Siting Liu, Xuanqi Chen, Bei Yu, “Differentiable Timing-Driven Hybrid Bonding Terminal Assignment for Face-to-Face Stacked 3D ICs”, ACM International Symposium on Physical Design (ISPD), Taipei, Mar. 31–Apr. 02, 2027.
+- \[C6\] *Mingjun Li*, Siying Yu, Lancheng Zou, Siting Liu, Xuanqi Chen, Bei Yu, “Differentiable Timing-Driven Hybrid Bonding Terminal Assignment for Face-to-Face Stacked 3D ICs”, ACM International Symposium on Physical Design (ISPD), Taipei, Mar. 31–Apr. 02, 2027.
+- \[C5\] Shuo Ren, Shixi Chen, Yaohui Han, Fangzhou Liu, *Mingjun Li*, Libo Shen, Xuanqi Chen, Rongliang Fu, Bei Yu, Tsung-Yi Ho, “ReSynP3D: Bridging Logic Resynthesis and Tier Repartitioning during 3D IC Placement Optimization”, IEEE/ACM Proceedings Design, Automation and Test in Europe (DATE), Dresden, Mar. 22–24, 2027.
 - \[C4\] Mingjun Wang, Guanqi Li, Yihan Wen, Lancheng Zou, *Mingjun Li*, Feng Gu, Fengrui Liu, Jianan Mu, Yuxuan Zhao, Tsung-Yi Ho, Huawei Li, Sung Kyu Lim, Bei Yu, “CU-3D: A Scalable Legality-Aware RTL-to-GDS Flow for 3D-IC Physical Design”, IEEE/ACM Asian and South Pacific Design Automation Conference (ASPDAC), Tokyo, Jan. 25–28, 2027. (Invited Paper)
 - \[C3\] Shuo Yin, Jiahao Xu, Jiaxi Jiang, *Mingjun Li*, Yuzhe Ma, Tsung-Yi Ho, Bei Yu, “G-Contour: GPU Accelerated Contour Tracing For Large-Scale Layouts”, IEEE/ACM International Conference on Computer-Aided Design (ICCAD), Munich, Oct. 26–30, 2025.
 - \[C2\] *Mingjun Li*\*, Pengjia Li\*, Shuo Yin, Shixin Chen, Beichen Li, Chong Tong, Jianlei Yang, Tinghuan Chen, Bei Yu, “WinoGen: A Highly Configurable Winograd Convolution IP Generator for Efficient CNN Acceleration on FPGA”, ACM/IEEE Design Automation Conference (DAC), 2024.
